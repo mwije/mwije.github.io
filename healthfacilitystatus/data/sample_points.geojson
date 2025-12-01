@@ -1,0 +1,28 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "name": "Facility A",
+          "value": 10
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [36.8219, -1.2921]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "name": "Facility B",
+          "value": 20
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [37.0, -1.3]
+        }
+      }
+    ]
+  }
+  
